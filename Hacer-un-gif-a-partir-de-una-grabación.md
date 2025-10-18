@@ -23,3 +23,7 @@ Este comando convertirá el vídeo en un montón de imágenes. Entre más dure e
 Este comando convertirá todas las imágenes del paso anterior en el archivo `.gif`.
 
 Y listo. Tenemos un archivo `.gif` creado a partir de un vídeo.
+
+### REFERENCIAS
+
+https://unix.stackexchange.com/questions/35282/convert-ogv-video-to-gif-animation
