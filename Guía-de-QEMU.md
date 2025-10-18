@@ -1,6 +1,8 @@
 ### Discos virtuales
 
 `qemu-img create -f qcow2 disk.qcow 10G`
+Es preferible esta opción porque se le da formato.
+
 `qemu-img create image.img 20G`
 
 ### Arquitecturas
