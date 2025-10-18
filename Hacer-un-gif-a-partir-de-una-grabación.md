@@ -2,7 +2,7 @@ En GNU+Linux y otros sistemas operativos se pueden convertir vídeos en archivos
 
 ### Lista de herramientas
 
-+ Grabador de vídeo (El de tu preferencia)
++ Grabador de vídeo (el de tu preferencia)
 + mplayer
 + ImageMagick
 
