@@ -1,4 +1,4 @@
-En GNU+Linux y otros sistemas operativos se pueden convertir vídeos en archivos .gif. He aquí como.
+En GNU+Linux y otros sistemas operativos se pueden convertir vídeos en archivos `.gif`. He aquí como.
 
 ### Lista de herramientas
 
