@@ -1,6 +1,6 @@
 ### Discos virtuales
 
-`qemu-img create image.qcow2 20G`
+`qemu-img create -f qcow2 disk.qcow 10G`
 `qemu-img create image.img 20G`
 
 ### Arquitecturas
