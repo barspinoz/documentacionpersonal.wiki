@@ -1,4 +1,4 @@
-### Discos virtuales.
+### Discos virtuales
 
 `qemu-img create image.qcow2 20G`
 `qemu-img create image.img 20G`
