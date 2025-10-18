@@ -1,60 +1,78 @@
-Guía de QEMU
+# Guía de QEMU
 
-Discos virtuales.
+### Discos virtuales.
 
-qemu-img create image.qcow2 20G
-qemu-img create image.img 20G
+`qemu-img create image.qcow2 20G`
+`qemu-img create image.img 20G`
 
-Arquitecturas
+### Arquitecturas
+
 Esto especifica la arquitectura de la máquina virtual.
 
-qemu-system-x86_64 – Arquitectura amd64 (64 bits)
+`qemu-system-x86_64`
+Arquitectura amd64 (64 bits)
 
-qemu-system-i386 – Arquitectura Intel de 32 bits
+`qemu-system-i386`
+Arquitectura Intel de 32 bits
 
-qemu-system-alpha – Arquitectura ALPHA de 64 bits
+`qemu-system-alpha`
+Arquitectura ALPHA de 64 bits
 
-qemu-system-arm – Arquitectura arm de 32 bits
+`qemu-system-arm`
+Arquitectura arm de 32 bits
 
-qemu-system-aarch64 – Arquitectura arm de 64 bits
+`qemu-system-aarch64`
+Arquitectura arm de 64 bits
 
-qemu-system-ppc – Arquitectura powerpc de 32 bits
+`qemu-system-ppc`
+Arquitectura powerpc de 32 bits
 
-qemu-system-ppc64 – Arquitectura powerpc de 64 bits
+`qemu-system-ppc64`
+Arquitectura powerpc de 64 bits
 
-qemu-system-sparc – Arquitectura SPARC. Ideal para Sun Solaris.
+`qemu-system-sparc`
+Arquitectura SPARC. Ideal para Sun Solaris.
 
-Parámetros
+### Parámetros
 
--m – Éste parámetro indica la cantidad de memoria RAM que se utilizará.
+`-m`
+Éste parámetro indica la cantidad de memoria RAM que se utilizará.
+
+Ejemplos:
+
+`-m 512M`
+`-m 1G`
+
+`-smp`
+Cantidad de núcleos e hilos que se utilizarán.
+
 Ejemplos.
--m 512M
--m 1G
+`-smp 2`
+`-smp 2, cores=1,threads=2`
 
--smp – Cantidad de núcleos e hilos que se utilizarán.
+`-cdrom`
+Indica la imagen que se emulará en una lectora de CD-ROM/DVD-R.
+
 Ejemplos.
--smp 2
--smp 2, cores=1,threads=2
+`-cdrom Ubuntu-16.04.iso`
 
--cdrom – Indica la imagen que se emulará en una lectora de CD-ROM/DVD-R.
+`-hda`
+Indica el disco duro virtual
+
 Ejemplos.
--cdrom Ubuntu-16.04.iso
+`-hda image.qcow2`
+`-hda image.img`
 
--hda – Indica el disco duro virtual
-Ejemplos.
--hda image.qcow2
--hda image.img
+`-enable-kvm`
+Habilita la virtualización por KVM
 
+`-vga virtio -display sdl,gl=on`
+Habilita la aceleracion grafica
 
+`-vga virtio -display gtk,gl=on`
+Habilita la aceleracion grafica pero usa gtk en vez de sdl
 
-
--enable-kvm – Habilita la virtualización por KVM
-
--vga virtio -display sdl,gl=on – Habilita la aceleracion grafica
-
--vga virtio -display gtk,gl=on – Habilita la aceleracion grafica pero usa gtk en vez de sdl
-
-
+### REFERENCIAS
 
 https://wiki.ubuntu.com/ARM64/QEMU
 [https://wiki.archlinux.org/title/QEMU_(Espa%C3%B1ol)](https://wiki.archlinux.org/title/QEMU_(Espa%C3%B1ol)#Redes)
