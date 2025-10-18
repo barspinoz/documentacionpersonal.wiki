@@ -52,13 +52,15 @@ Ejemplos:
 `-cdrom`
 Indica la imagen que se emulará en una lectora de CD-ROM/DVD-R.
 
-Ejemplos.
+Ejemplos:
+
 `-cdrom Ubuntu-16.04.iso`
 
 `-hda`
 Indica el disco duro virtual
 
-Ejemplos.
+Ejemplos:
+
 `-hda image.qcow2`
 `-hda image.img`
 
