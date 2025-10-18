@@ -8,25 +8,25 @@
 Esto especifica la arquitectura de la máquina virtual.
 
 `qemu-system-x86_64`
-Arquitectura amd64 (64 bits)
+Arquitectura amd64 (64 bits).
 
 `qemu-system-i386`
-Arquitectura Intel de 32 bits
+Arquitectura Intel de 32 bits.
 
 `qemu-system-alpha`
-Arquitectura ALPHA de 64 bits
+Arquitectura ALPHA de 64 bits.
 
 `qemu-system-arm`
-Arquitectura arm de 32 bits
+Arquitectura arm de 32 bits.
 
 `qemu-system-aarch64`
-Arquitectura arm de 64 bits
+Arquitectura arm de 64 bits.
 
 `qemu-system-ppc`
-Arquitectura powerpc de 32 bits
+Arquitectura powerpc de 32 bits.
 
 `qemu-system-ppc64`
-Arquitectura powerpc de 64 bits
+Arquitectura powerpc de 64 bits.
 
 `qemu-system-sparc`
 Arquitectura SPARC. Ideal para Sun Solaris.
@@ -57,7 +57,7 @@ Ejemplos:
 `-cdrom Ubuntu-16.04.iso`
 
 `-hda`
-Indica el disco duro virtual
+Indica el disco duro virtual.
 
 Ejemplos:
 
@@ -65,13 +65,13 @@ Ejemplos:
 `-hda image.img`
 
 `-enable-kvm`
-Habilita la virtualización por KVM
+Habilita la virtualización por KVM.
 
 `-vga virtio -display sdl,gl=on`
-Habilita la aceleracion grafica
+Habilita la aceleracion grafica.
 
 `-vga virtio -display gtk,gl=on`
-Habilita la aceleracion grafica pero usa gtk en vez de sdl
+Habilita la aceleracion grafica pero usa gtk en vez de sdl.
 
 ### REFERENCIAS
 
