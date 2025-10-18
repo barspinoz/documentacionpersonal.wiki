@@ -46,7 +46,8 @@ Ejemplos:
 `-smp`
 Cantidad de núcleos e hilos que se utilizarán.
 
-Ejemplos.
+Ejemplos:
+
 `-smp 2`
 `-smp 2, cores=1,threads=2`
 
