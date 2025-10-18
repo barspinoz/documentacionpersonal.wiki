@@ -1,5 +1,3 @@
-# Guía de QEMU
-
 ### Discos virtuales.
 
 `qemu-img create image.qcow2 20G`
