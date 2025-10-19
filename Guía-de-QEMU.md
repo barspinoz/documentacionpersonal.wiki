@@ -59,7 +59,7 @@ Ejemplos:
 `-smp 2`
 `-smp 2, cores=1,threads=2`
 
-### CD-ROM/DVD-R
+### CD-ROM/DVD-R (virtual)
 
 `-cdrom`
 Indica la imagen que se emulará en una lectora de CD-ROM/DVD-R.
