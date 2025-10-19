@@ -18,7 +18,11 @@ Ojo, el usuario (ajeno a root obviamente) debe estar en el grupo wheel. Para añ
 
 **En GNU+Linux:**
 
-`sudo usermod -aG wheel`
+`usermod -aG wheel`
+
+También puede existir la posibilidad de que el grupo no haya sido creado, entonces:
+
+`groupadd wheel`
 
 ### Referencias
 
