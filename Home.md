@@ -5,7 +5,7 @@ Hecha por Roman Espinosa :dancing_women:
 
 # INDICE
 
-### IMAGEN Y VÍDEO
+## IMAGEN Y VÍDEO
 
-[GIF A VIDEO](#Hacer-un-gif-a-partir-de-una-grabación)
+### [GIF A VIDEO](Hacer-un-gif-a-partir-de-una-grabación)
 
