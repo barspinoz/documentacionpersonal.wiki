@@ -93,7 +93,7 @@ Habilita la aceleracion grafica pero usa gtk en vez de sdl.
 
 Para poder conectarse a la maquina virtual, por ejemplo por SSH, podemos usar el siguiente comando:
 
-`-net user,hostfwd=tcp::2222-:22`
+`-net user,hostfwd=tcp:127.0.0.1:4444-10.0.2.5:22`
 
 ### REFERENCIAS
 
