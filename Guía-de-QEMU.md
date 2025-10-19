@@ -1,4 +1,4 @@
-### Discos virtuales
+## Discos virtuales
 
 `qemu-img create -f qcow2 disk.qcow 10G`
 Es preferible esta opción porque se le da formato.
@@ -9,7 +9,7 @@ Para convertir discos de VirtualBox a discos de QEMU podemos usar el siguiente c
 
 `qemu-img convert -f vdi -O qcow2 win10.vdi -p -S 512 win10.qcow2`
 
-### Arquitecturas
+## Arquitecturas
 
 Esto especifica la arquitectura de la máquina virtual.
 
@@ -37,7 +37,9 @@ Arquitectura powerpc de 64 bits.
 `qemu-system-sparc`
 Arquitectura SPARC. Ideal para Sun Solaris.
 
-### Parámetros
+## Parámetros
+
+### Memoria
 
 `-m`
 Éste parámetro indica la cantidad de memoria RAM que se utilizará.
@@ -47,6 +49,8 @@ Ejemplos:
 `-m 512M`
 `-m 1G`
 
+### Núcleos e hilos
+
 `-smp`
 Cantidad de núcleos e hilos que se utilizarán.
 
@@ -55,12 +59,16 @@ Ejemplos:
 `-smp 2`
 `-smp 2, cores=1,threads=2`
 
+### CD-ROM/DVD-R
+
 `-cdrom`
 Indica la imagen que se emulará en una lectora de CD-ROM/DVD-R.
 
 Ejemplos:
 
 `-cdrom Ubuntu-16.04.iso`
+
+### Discos duros (virtuales)
 
 `-hda`
 Indica el disco duro virtual.
@@ -69,6 +77,8 @@ Ejemplos:
 
 `-hda image.qcow2`
 `-hda image.img`
+
+### Aceleración de gráficos
 
 `-enable-kvm`
 Habilita la virtualización por KVM.
