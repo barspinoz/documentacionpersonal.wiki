@@ -5,6 +5,10 @@ Es preferible esta opción porque se le da formato.
 
 `qemu-img create image.img 20G`
 
+Para convertir discos de VirtualBox a discos de QEMU podemos usar el siguiente comando:
+
+`qemu-img convert -f vdi -O qcow2 win10.vdi -p -S 512 win10.qcow2`
+
 ### Arquitecturas
 
 Esto especifica la arquitectura de la máquina virtual.
