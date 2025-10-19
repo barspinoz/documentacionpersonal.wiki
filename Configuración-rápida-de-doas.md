@@ -18,7 +18,7 @@ Ojo, el usuario (ajeno a root obviamente) debe estar en el grupo wheel. Para añ
 
 **En GNU+Linux:**
 
-`usermod -aG wheel`
+`usermod -aG wheel usuario`
 
 También puede existir la posibilidad de que el grupo no haya sido creado, entonces:
 
