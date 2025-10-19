@@ -6,7 +6,7 @@ La configuración rápida sería:
 
 Generalmente se encuentra en:
 
-GNU+Linux
+**GNU+Linux:**
 
 `/etc/doas.conf`
 
@@ -16,7 +16,7 @@ GNU+Linux
 
 Ojo, el usuario (ajeno a root obviamente) debe estar en el grupo wheel. Para añadirlo se usaría:
 
-En GNU+Linux:
+**En GNU+Linux:**
 
 `sudo usermod -aG wheel`
 
