@@ -97,7 +97,7 @@ Ejemplo:
 
 `-g 1024x768`
 
-### REFERENCIAS
+## Referencias
 
 https://wiki.ubuntu.com/ARM64/QEMU
 
