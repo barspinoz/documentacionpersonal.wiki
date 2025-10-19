@@ -82,5 +82,7 @@ Habilita la aceleracion grafica pero usa gtk en vez de sdl.
 ### REFERENCIAS
 
 https://wiki.ubuntu.com/ARM64/QEMU
-[https://wiki.archlinux.org/title/QEMU_(Espa%C3%B1ol)](https://wiki.archlinux.org/title/QEMU_(Espa%C3%B1ol)#Redes)
+[https://wiki.archlinux.org/title/QEMU_(Espa%C3%B1ol)]
+(https://wiki.archlinux.org/title/QEMU_(Espa%C3%B1ol)#Redes)
 https://wiki.qemu.org/Features/HelperNetworking
+https://github.com/sej7278/virt-installs
