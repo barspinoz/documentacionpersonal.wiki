@@ -89,15 +89,13 @@ Habilita la aceleracion grafica.
 `-vga virtio -display gtk,gl=on`
 Habilita la aceleracion grafica pero usa gtk en vez de sdl.
 
-### Redes
+### Pantalla
 
-Para poder conectarse a la maquina virtual, por ejemplo por SSH, podemos usar el siguiente comando:
+Para cambiar la resolución de la pantalla se usa: `-g`
 
-`-net user,hostfwd=tcp:127.0.0.1:4444-10.0.2.5:22`
+Ejemplo:
 
-Y para poder hacer SSH:
-
-`ssh root@127.0.0.1 -p 4444`
+`-g 1024x768`
 
 ### REFERENCIAS
 
