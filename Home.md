@@ -7,3 +7,5 @@ Hecha por Roman Espinosa :dancing_women:
 
 ### IMAGEN Y VÍDEO
 
+[GIF A VIDEO](#Hacer-un-gif-a-partir-de-una-grabación)
+
