@@ -95,6 +95,10 @@ Para poder conectarse a la maquina virtual, por ejemplo por SSH, podemos usar el
 
 `-net user,hostfwd=tcp:127.0.0.1:4444-10.0.2.5:22`
 
+Y para poder hacer SSH:
+
+`ssh root@127.0.0.1 -p 4444`
+
 ### REFERENCIAS
 
 https://wiki.ubuntu.com/ARM64/QEMU
@@ -104,3 +108,5 @@ https://wiki.archlinux.org/title/QEMU_(Espa%C3%B1ol)
 https://wiki.qemu.org/Features/HelperNetworking
 
 https://github.com/sej7278/virt-installs
+
+https://askubuntu.com/questions/1486227/how-to-connect-via-ssh-to-different-qemu-instances
