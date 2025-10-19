@@ -79,6 +79,12 @@ Habilita la aceleracion grafica.
 `-vga virtio -display gtk,gl=on`
 Habilita la aceleracion grafica pero usa gtk en vez de sdl.
 
+### Redes
+
+Para poder conectarse a la maquina virtual, por ejemplo por SSH, podemos usar el siguiente comando:
+
+`-net user,hostfwd=tcp::2222-:22`
+
 ### REFERENCIAS
 
 https://wiki.ubuntu.com/ARM64/QEMU
